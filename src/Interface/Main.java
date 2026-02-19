@@ -18,7 +18,8 @@ public class Main{
                 System.out.println("\n1.Add Books.");
                 System.out.println("2.View All Books.");
                 System.out.println("3.Search Books.");
-                System.out.println("4.Exit.");
+                System.out.println("4.Delete Books.");
+                System.out.println("5.Exit.");
                 System.out.print("\nEnter the Number For Service:");
                 int choice = sc.nextInt();
                 sc.nextLine();
@@ -44,6 +45,12 @@ public class Main{
                         break;
 
                     case 4:
+                        System.out.println("Delete the Book");
+                        String deleteTitle = sc.nextLine();
+                        myLibrary.deleteBook(deleteTitle);
+                        break;
+
+                    case 5:
                         running = false;
                         System.out.println("GoodBye!");
                         break;
